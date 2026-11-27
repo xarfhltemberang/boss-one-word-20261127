@@ -8,7 +8,7 @@ Every office has one: the boss who answers a private email by hitting reply-all,
 
 > Replyaller
 
-Character count: 11
+Character count: 10
 
 ## How to run
 
